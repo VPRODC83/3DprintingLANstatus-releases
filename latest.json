@@ -1,6 +1,6 @@
 {
- "version": "1.24",
- "apk": "apk/3DPrintingLANStatus-1.24.apk",
- "size": 5404120,
- "notes": "- Segurança do cartão SD: a aba Arquivos fica totalmente bloqueada (listar, copiar e apagar) enquanto a impressora imprime, está pausada ou preparando, e também quando o app não tem o status atual dela. A trava é conferida antes de cada operação e antes de cada arquivo; se a impressão começar no meio, a operação para na hora.\n- Copiar para o celular: os arquivos selecionados vão para Downloads › 3D Printing LAN Status › <nome da impressora>, visível no app Arquivos do Android."
+ "version": "1.25",
+ "apk": "apk/3DPrintingLANStatus-1.25.apk",
+ "size": 5670132,
+ "notes": "- Alertas e erros agora trazem uma descrição curta do problema, além do código (no card de alertas e nas notificações), no idioma do app.\n- As descrições são as oficiais da Bambu: já vêm dentro do app (funcionam sem internet) e são atualizadas automaticamente uma vez por semana quando o celular tem internet."
 }
